@@ -1,0 +1,28 @@
+<?php
+/**
+ * WordPress Multisite — wp-config.php constants.
+ *
+ * Add these ABOVE the line that says "That's all, stop editing!".
+ * Enable multisite first: add `define( 'WP_ALLOW_MULTISITE', true );`,
+ * save, then visit Tools -> Network Setup in wp-admin and follow the
+ * on-screen steps — WordPress will print the exact values for YOUR
+ * install. The block below is the shape of what it prints; replace the
+ * placeholder values with the ones Network Setup gives you.
+ */
+
+// --- Step 1: allow the Network Setup screen. ---
+define( 'WP_ALLOW_MULTISITE', true );
+
+// --- Step 2: after running Network Setup, it prints a block like this. ---
+define( 'MULTISITE', true );
+define( 'SUBDOMAIN_INSTALL', false ); // true for subdomain.conf, false for subdirectory.conf
+define( 'DOMAIN_CURRENT_SITE', 'example.com' );
+define( 'PATH_CURRENT_SITE', '/' );
+define( 'SITE_ID_CURRENT_SITE', 1 );
+define( 'BLOG_ID_CURRENT_SITE', 1 );
+
+// --- Optional: domain mapping (custom domains per subsite). ---
+// 1. Copy wp-content/sunrise.php from the "WordPress MU Domain Mapping"
+//    plugin (or your mapping plugin) into wp-content/.
+// 2. Uncomment the next line:
+// define( 'SUNRISE', 'on' );
